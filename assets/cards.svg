@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 56">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9871f7"/><stop offset="1" stop-color="#5740c6"/>
+    </linearGradient>
+    <g id="card">
+      <rect x="-15" y="-21" width="30" height="42" rx="5" stroke="white" stroke-width="2"/>
+      <rect x="-11" y="-17" width="22" height="34" rx="3" fill="none" stroke="white" stroke-opacity=".55"/>
+      <g fill="none" stroke="white" stroke-linecap="round" stroke-width="1.6">
+        <path d="M0-3V-8M0 3V8M-3 0H-8M3 0H8"/>
+        <path d="M0-4V-7M0 4V7M-4 0H-7M4 0H7" transform="rotate(45)"/>
+      </g>
+      <circle r="1.4" fill="white"/>
+    </g>
+    <path id="star" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6"/>
+  </defs>
+  <ellipse cx="48" cy="51" rx="32" ry="3" fill="#eeecfb"/>
+  <use xlink:href="#card" transform="translate(33 29) rotate(-23)" fill="#54c8bf"/>
+  <use xlink:href="#card" transform="translate(64 29) rotate(22)" fill="#ff9067"/>
+  <use xlink:href="#card" transform="translate(48 25) rotate(-4)" fill="url(#purple)"/>
+  <use xlink:href="#star" transform="translate(11 19)" fill="#a287ff"/>
+  <use xlink:href="#star" transform="translate(82 8) scale(.8)" fill="#ffb861"/>
+  <use xlink:href="#star" transform="translate(86 37) scale(.7)" fill="#a287ff"/>
+  <circle cx="12" cy="36" r="1.8" fill="#ffbe72"/>
+</svg>
